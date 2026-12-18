@@ -101,7 +101,7 @@ Comprobación con la tabla de tiempos: 833,504 ms × (1.000.000 / 16.000)² = 83
 
 Con 1.000.000 de ventas, el reporte v0.1 tardaría casi una hora, y casi todo ese tiempo se lo lleva `clientesRecurrentes`. Las demás funciones juntas no pasan de un segundo.
 
-*Nota: los tiempos de menos de 1 ms cambian un poco en cada ejecución, así que las estimaciones son aproximadas.*
+*Nota: estas mediciones se hicieron en mi computador. Los milisegundos dependen del procesador, de la versión de Node.js y de los programas abiertos, y los tiempos de menos de 1 ms cambian un poco en cada ejecución. Por eso las estimaciones son aproximadas: lo que se compara es cómo crece el tiempo, no el valor exacto.*
 
 ## 5. Riesgos (de mayor a menor)
 
