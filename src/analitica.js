@@ -315,6 +315,9 @@ function parMasCercano(precios, presupuesto) {
 }
 
 
+
+
+
 module.exports = {
   valorVenta: valorVenta,
   totalVendido: totalVendido,
@@ -341,6 +344,7 @@ module.exports = {
   clientesRecurrentesMap: clientesRecurrentesMap,
   comboRegalo: comboRegalo,
   comboRegaloMap: comboRegaloMap,
+  productoEstrellaPorCiudad: productoEstrellaPorCiudad,
   primerClienteUnico: primerClienteUnico,
   mejorSemanaBruta: mejorSemanaBruta,
   mejorSemana: mejorSemana,
